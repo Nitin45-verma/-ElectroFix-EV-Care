@@ -15,9 +15,9 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="min-h-screen flex flex-col bg-white text-[#0F172A] overflow-x-hidden">
+      <div className="min-h-screen flex flex-col bg-white text-[#0F172A] overflow-x-clip">
         <Navbar />
-        <main className="flex-grow">
+        <main className="flex-grow pt-14 sm:pt-16">
           <Hero />
           <Services onSelectService={setSelectedService} />
           <WhyUs />

@@ -5,7 +5,6 @@ import {
   Instagram,
   MapPin,
   Phone,
-  Zap,
 } from 'lucide-react';
 import { BUSINESS } from '../data/business';
 
@@ -81,19 +80,17 @@ export default function LocationFooter() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
             {/* Brand Summary */}
             <div className="lg:col-span-4">
-              <div className="flex items-center gap-2.5 mb-4">
-                <div className="relative flex items-center justify-center w-10 h-10 rounded-xl bg-[#0B1F4D] border border-white/10">
-                  <Zap className="w-5 h-5 text-[#FF5C00] fill-[#FF5C00]" />
-                  <span
-                    aria-hidden="true"
-                    className="absolute -bottom-1 left-2 right-2 h-1 rounded-full bg-[#FF5C00]"
-                  />
-                </div>
-                <span className="font-display font-extrabold text-xl tracking-tight">
-                  <span className="text-[#4D94FF]">ElectroFix</span>{' '}
-                  <span className="text-white">EV Care</span>
-                </span>
-              </div>
+              <a
+                href="#home"
+                aria-label="ElectroFix EV Care Home"
+                className="inline-block rounded-2xl bg-white px-4 py-2.5 shadow-md mb-4"
+              >
+                <img
+                  src="/logo.png"
+                  alt="ElectroFix EV Care"
+                  className="h-14 w-auto object-contain"
+                />
+              </a>
               <p className="text-sm text-slate-300 leading-relaxed max-w-sm">
                 {BUSINESS.tagline}. Specialists in electric scooter general service, battery &amp;
                 BMS diagnostics, motor &amp; controller repairs, and genuine spare parts.

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { Menu, Phone, X, Zap } from 'lucide-react';
+import { Menu, Phone, X } from 'lucide-react';
 import { BUSINESS } from '../data/business';
 
 const NAV_LINKS = [
@@ -28,37 +28,25 @@ export default function Navbar() {
 
   return (
     <header
-      className={`sticky top-0 z-50 w-full transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-50 w-full transition-all duration-300 ${
         scrolled
           ? 'bg-white/95 backdrop-blur-md shadow-[0_6px_30px_rgba(11,31,77,0.08)] border-b border-slate-200/80'
-          : 'bg-white/85 backdrop-blur-md border-b border-slate-200/50'
+          : 'bg-white/90 backdrop-blur-md border-b border-slate-200/50'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-18 sm:h-20">
+        <div className="flex items-center justify-between h-14 sm:h-16">
           {/* Brand Logo */}
           <a
             href="#home"
-            className="flex items-center gap-2.5 group shrink-0"
+            className="flex items-center gap-2.5 group shrink-0 py-0.5"
             aria-label="ElectroFix EV Care Home"
           >
-            <div className="relative flex items-center justify-center w-10 h-10 rounded-xl bg-[#0B1F4D] text-white shadow-sm group-hover:bg-[#0052CC] transition-colors">
-              <Zap className="w-5 h-5 text-[#FF5C00] fill-[#FF5C00]" />
-              <span
-                aria-hidden="true"
-                className="absolute -bottom-1 left-2 right-2 h-1 rounded-full bg-[#FF5C00]"
-              />
-            </div>
-            <div className="flex flex-col leading-none">
-              <span className="font-display font-extrabold text-lg sm:text-xl tracking-tight">
-                <span className="text-[#0052CC]">ElectroFix</span>{' '}
-                <span className="text-[#0B1F4D]">EV Care</span>
-              </span>
-              <span className="text-[11px] font-medium text-[#475569] tracking-wide mt-0.5 flex items-center gap-1.5">
-                <span className="inline-block w-3 h-0.5 rounded-full bg-[#FF5C00]" />
-                Jhotwara, Jaipur
-              </span>
-            </div>
+            <img
+              src="/logo.png"
+              alt="ElectroFix EV Care"
+              className="h-10 sm:h-11 w-auto object-contain mix-blend-multiply transition-transform duration-200 group-hover:scale-[1.03]"
+            />
           </a>
 
           {/* Desktop Navigation */}
@@ -85,7 +73,7 @@ export default function Navbar() {
             </a>
             <a
               href="#booking"
-              className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-[#FF5C00] hover:bg-[#E04E00] text-white text-sm font-bold shadow-[0_6px_18px_rgba(255,92,0,0.28)] hover:shadow-[0_8px_22px_rgba(255,92,0,0.38)] transition-all active:scale-[0.98]"
+              className="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-[#FF5C00] hover:bg-[#E04E00] text-white text-sm font-bold shadow-[0_6px_18px_rgba(255,92,0,0.28)] hover:shadow-[0_8px_22px_rgba(255,92,0,0.38)] transition-all active:scale-[0.98]"
             >
               Book Service
             </a>
